@@ -1,0 +1,68 @@
+[
+  {
+    "username": "autodl_test_user",
+    "password": "scrypt:32768:8:1$vftOMfcvZaTSSm5h$b109dc0fdcc8f658d492e89f71421090e67cff39f6b1f9c3db43f486c4b9306983ab1439f174bf4150d7adef9bf7e5ca1a72ec1c235d88dd781b605b2cfa77f0",
+    "role": "teacher",
+    "created_at": "2026-04-30T03:01:00.522783"
+  },
+  {
+    "username": "666",
+    "password": "scrypt:32768:8:1$Avkze1kM4ERMVGd9$48a6a6e6b182514f3c724fbc941a6c0be47d086df6fb4653192c04f8cff8b3631cb5423d2ba06e4ccbc739dc262a06c89b85eaf4d74a0e885acfd9a49e27eb83",
+    "role": "teacher",
+    "created_at": "2026-04-30T04:19:27.752006"
+  },
+  {
+    "username": "cursor_tester",
+    "password": "scrypt:32768:8:1$I7QIVYoUg2oVFPUg$492f961dc38be17d715585cdd8956420789259e43b4e56d2dbf2a69ffd4803eaf392ba907800b67d1d68673dc3f09c553e6342e528011c731b373ea7e6811ba3",
+    "role": "teacher",
+    "created_at": "2026-05-01T11:12:52.640595"
+  },
+  {
+    "username": "888",
+    "password": "scrypt:32768:8:1$SphTo2LkvwTfXl0W$34d3e095acbbae29f0b0009aff0bcdddda1f2c38adc53d518108475dd645e4142e7da7371b16b2739d7102e246113f564c9597ebc622eb0f488b3fd858b12ee5",
+    "role": "student",
+    "created_at": "2026-05-01T12:57:06.381559"
+  },
+  {
+    "username": "999",
+    "password": "scrypt:32768:8:1$3sQPjVk0nQy2xNDG$84a326694354a65962437a123da6de0d8af324869d9b1862f9285d4890a2e178cd710acc6e07f7b02add0e67a6f136e0bfd9115aadb789d3d6179e28694ae4cf",
+    "role": "teacher",
+    "created_at": "2026-05-01T13:04:26.037721"
+  },
+  {
+    "username": "123",
+    "password": "scrypt:32768:8:1$YVi8dQkS8PhPiQom$753e021edca7a8ce59f6bbbacb58da4db59b426393e4cb4178dd54bc338c9a567ae530c13aa997e2d031cc015dfb3c55c578d5739937bec128c393c7e60cb948",
+    "role": "teacher",
+    "created_at": "2026-05-01T13:12:36.687289"
+  },
+  {
+    "username": "9999",
+    "password": "scrypt:32768:8:1$jtp0Ht8iJZkvCwF3$6ce2098b65a575a407d9abf4f8abf0388a7ae5c38036e1534a9797555848608a2d9970e63690d455a7f5e3e9cfd2b5d63f6db7e10566281e07d752887be93bc3",
+    "role": "teacher",
+    "created_at": "2026-05-01T13:21:00.842507"
+  },
+  {
+    "username": "6666",
+    "password": "scrypt:32768:8:1$R3PPx9Hizc2mjP9F$f39044e5501fc053f0f42d4d4b66f6be84cdf183b6f1c15ddb8145e8f664b2d59184adea575a59f69715a10c92764d79d53399921b19908502c99599d00b231f",
+    "role": "teacher",
+    "created_at": "2026-05-01T13:28:36.629860"
+  },
+  {
+    "username": "rolecheck_1777642232",
+    "password": "scrypt:32768:8:1$6UNU0ENsfFAlOizl$6fb4b86f223e49398fd460da565d8118b575648d346fce40137e4f8d0c84ed86146879ccb44c6b6e5dc073a03472c038926366250581890b6a7e7c0743e95cbd",
+    "role": "teacher",
+    "created_at": "2026-05-01T13:30:32.941422"
+  },
+  {
+    "username": "rolecheck4_1777642337",
+    "password": "scrypt:32768:8:1$uxir6nhJ3vlML7Us$fe4e06155ed42139f6a2d0e9d29fa1bac5e21185a4dbfdd293683e132b79e5d0e698e0926de1371c7363c4bdc5a461038b60e53ac02ea4d85f14f5a7eadf3bb3",
+    "role": "student",
+    "created_at": "2026-05-01T13:32:18.010673"
+  },
+  {
+    "username": "333",
+    "password": "scrypt:32768:8:1$7bsy5B2F8mfpg8pC$a7ca93da30dc16fad2e813fee098c567d427a78b4f95ccc0ffa000b138ab98402d2e4d4d3ff996ad55c14ad03530c54eddd98a82d81b155b03b9de8c976dc8ff",
+    "role": "student",
+    "created_at": "2026-05-01T13:33:22.620587"
+  }
+]
